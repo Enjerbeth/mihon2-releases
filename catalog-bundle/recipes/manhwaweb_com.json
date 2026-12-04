@@ -4,7 +4,7 @@
   "name": "ManhwaWeb",
   "baseUrl": "https://manhwaweb.com",
   "lang": "es",
-  "version": 1,
+  "version": 2,
   "preset": "JSON_API",
   "status": "ACTIVE",
   "maxHtmlBytes": 2097152,
@@ -17,7 +17,7 @@
     "titleSelector": "$.name",
     "linkSelector": "$._id",
     "chapterSelector": "$.chapters[*]",
-    "pageImgSelector": "$.chapters.img[*]"
+    "pageImgSelector": "$.img[*]"
   },
   "jsonApi": {
     "apiBaseUrl": "https://api.manhwaweb.com",
@@ -63,7 +63,7 @@
     },
     "pagesRequest": {
       "method": "GET",
-      "pathTemplate": "/chapters/see/{chapterSlug}",
+      "pathTemplate": "/chapters/see_new/{chapterSlug}",
       "headers": {
         "Origin": "{baseUrl}",
         "Referer": "{baseUrl}/"
@@ -109,15 +109,15 @@
     "chapters": {
       "itemsPath": "$.chapters[*]",
       "numberPath": "$.chapter",
-      "urlPath": "$.link",
+      "urlPath": "$.versions[0].link",
       "urlTemplate": "/leer/{slug}-{number}_01",
       "nameTemplate": "Capítulo {number}",
-      "datePath": "$.create",
+      "datePath": "$.versions[0].create",
       "dateFormat": "epoch_millis",
       "sortDescending": true
     },
     "pages": {
-      "itemsPath": "$.chapter.img[*]",
+      "itemsPath": "$.img[*]",
       "imageUrlPath": "$"
     }
   },
