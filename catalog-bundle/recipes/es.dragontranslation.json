@@ -4,7 +4,7 @@
   "name": "DragonTranslation.org",
   "baseUrl": "https://dragontranslation.org",
   "lang": "es",
-  "version": 1,
+  "version": 2,
   "preset": "MADARA",
   "status": "ACTIVE",
   "catalogPath": "/manga",
@@ -18,17 +18,6 @@
     "chapterSelector": "li.wp-manga-chapter a",
     "pageImgSelector": "div.reading-content img.wp-manga-chapter-img, div.reading-content img"
   },
-  "pipelineSteps": [
-    {
-      "op": "css_select",
-      "selector": "div.page-item-detail",
-      "attribute": "innerHTML"
-    },
-    {
-      "op": "trim_normalize",
-      "collapseWhitespace": true
-    }
-  ],
   "upstreamSourceId": 4647982373411241498,
   "upstreamRepo": "keiyoushi/extensions-source",
   "mirrors": [
