@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-11-27T10:31:27Z",
-  "catalogRevision": 35,
+  "catalogRevision": 36,
   "entries": [
     {
       "sourceId": "anzmanga_com",
@@ -11213,10 +11213,10 @@
       "name": "InfraFandub",
       "baseUrl": "https://infrafandub.com",
       "lang": "es",
-      "version": 1,
+      "version": 2,
       "versionId": 1,
       "preset": "MADARA",
-      "status": "ACTIVE",
+      "status": "DISABLED",
       "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/infrafandub/res/mipmap-xhdpi/ic_launcher.png",
       "recipePath": "recipes/infrafandub_com.json",
       "mode": "declarative",
@@ -11227,8 +11227,7 @@
         5594696691862732725
       ],
       "license": "Apache-2.0",
-      "attribution": "The Tachiyomi / Keiyoushi Contributors",
-      "sha256": "53e65c370bf2685fc4e3fa80564d2774dbda46683ca126629c1506a8abe11bb7"
+      "attribution": "The Tachiyomi / Keiyoushi Contributors"
     },
     {
       "sourceId": "inventariooculto_com",
