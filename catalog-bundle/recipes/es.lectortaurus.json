@@ -20,13 +20,8 @@
   },
   "pipelineSteps": [
     {
-      "op": "css_select",
-      "selector": "div.page-item-detail",
-      "attribute": "innerHTML"
-    },
-    {
-      "op": "trim_normalize",
-      "collapseWhitespace": true
+      "op": "referer_bind",
+      "refererUrl": "https://lectortaurus.com"
     }
   ],
   "upstreamSourceId": 5157867187592331768,
@@ -71,8 +66,6 @@
         "urlSelector": "div.m-name a, h3 a, div.post-title a, a[href*='/manga/']",
         "titleSelector": "div.m-name a, h3 a, div.post-title a, a[href*='/manga/']",
         "coverSelector": "img",
-        "lastChapterSelector": "div.chapter a, span.chapter a, td.chapter a",
-        "lastChapterUrlSelector": "div.chapter a, span.chapter a, td.chapter a",
         "nextPageSelector": "a.next.page-numbers, nav.navigation a.next"
       },
       {
