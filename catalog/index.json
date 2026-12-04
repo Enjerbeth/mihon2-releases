@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T10:31:30Z",
-  "catalogRevision": 31,
+  "generatedAt": "2026-12-04T00:39:55Z",
+  "catalogRevision": 32,
   "recipes": [
     {
       "schemaVersion": 1,
@@ -132,7 +132,7 @@
         "https://archiviumbar.com"
       ],
       "upstreamSourceId": 404674447362480247,
-      "upstreamExtVersionCode": 106072,
+      "upstreamExtVersionCode": 106074,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
@@ -169,7 +169,7 @@
           "refererUrl": "https://begatranslation.com/"
         }
       ],
-      "upstreamExtVersionCode": 106063
+      "upstreamExtVersionCode": 106065
     },
     {
       "schemaVersion": 1,
@@ -380,7 +380,7 @@
       "mirrors": [
         "https://apollcomics.es"
       ],
-      "upstreamExtVersionCode": 106063
+      "upstreamExtVersionCode": 106065
     },
     {
       "schemaVersion": 1,
@@ -437,7 +437,7 @@
       "mirrors": [
         "https://dragontranslation.org"
       ],
-      "upstreamExtVersionCode": 106068
+      "upstreamExtVersionCode": 106070
     },
     {
       "schemaVersion": 1,
@@ -519,7 +519,7 @@
       "mirrors": [
         "https://lectortaurus.com"
       ],
-      "upstreamExtVersionCode": 106071
+      "upstreamExtVersionCode": 106073
     },
     {
       "schemaVersion": 1,
@@ -606,7 +606,7 @@
       "mirrors": [
         "https://m440.in"
       ],
-      "upstreamExtVersionCode": 106005,
+      "upstreamExtVersionCode": 106006,
       "catalogPath": "",
       "useHomeFallback": true,
       "requiresWebViewCapture": true,
@@ -719,7 +719,7 @@
         "https://houseofotakusv2.xyz"
       ],
       "upstreamSourceId": 1968531533450563052,
-      "upstreamExtVersionCode": 106060,
+      "upstreamExtVersionCode": 106062,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
@@ -800,7 +800,7 @@
           "refererUrl": "https://infrafandub.com/"
         }
       ],
-      "upstreamExtVersionCode": 106064
+      "upstreamExtVersionCode": 106066
     },
     {
       "schemaVersion": 1,
@@ -835,7 +835,7 @@
         "https://scan-inmortal.com"
       ],
       "upstreamSourceId": 8879875375160764811,
-      "upstreamExtVersionCode": 106065,
+      "upstreamExtVersionCode": 106067,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
@@ -871,7 +871,7 @@
         "https://inventariooculto.com"
       ],
       "upstreamSourceId": 609477585841458199,
-      "upstreamExtVersionCode": 106060,
+      "upstreamExtVersionCode": 106062,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
@@ -907,7 +907,7 @@
         "https://www.kazokuden.com"
       ],
       "upstreamSourceId": 475788948976592183,
-      "upstreamExtVersionCode": 106060,
+      "upstreamExtVersionCode": 106062,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
@@ -967,7 +967,7 @@
         "https://lectorhades.latamtoon.com"
       ],
       "upstreamSourceId": 8311505150576608267,
-      "upstreamExtVersionCode": 106065,
+      "upstreamExtVersionCode": 106067,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
@@ -976,7 +976,7 @@
       "name": "LeerCapitulo",
       "baseUrl": "https://www.leercapitulo.co",
       "lang": "es",
-      "version": 2,
+      "version": 3,
       "versionId": 1,
       "preset": "CSS_GENERIC",
       "status": "ACTIVE",
@@ -991,6 +991,7 @@
         "titleSelector": "a.lc-card-name, a.lc-release-title, a.lc-slide-name",
         "linkSelector": "a.lc-card-name, a.lc-release-title, a.lc-slide-name, a.lc-card-cover",
         "coverSelector": "img",
+        "detailsCoverSelector": "div.lc-cover-lg img, div.bookinfo-pic img, img.lc-cover",
         "chapterSelector": "a.lc-chapter-row, div.chapter-list ul li a",
         "chapterNameSelector": "span.n",
         "chapterDateSelector": "span.d",
@@ -1140,7 +1141,8 @@
         "Referer": "https://mangadot.net/"
       },
       "mirrors": [
-        "https://mangadot.net"
+        "https://mangadot.net",
+        "https://mangadot.to"
       ],
       "upstreamSourceId": 1356109540530417190,
       "upstreamRepo": "Keiyoushi",
@@ -1157,7 +1159,7 @@
           "refererUrl": "https://mangadot.net/"
         }
       ],
-      "upstreamExtVersionCode": 106031,
+      "upstreamExtVersionCode": 106032,
       "useHomeFallback": true
     },
     {
@@ -1231,7 +1233,7 @@
           "refererUrl": "https://mangasnosekai.com/"
         }
       ],
-      "upstreamExtVersionCode": 106081
+      "upstreamExtVersionCode": 106083
     },
     {
       "schemaVersion": 1,
@@ -1303,7 +1305,7 @@
         "https://manhwa-es.com"
       ],
       "upstreamSourceId": 3548601371328353875,
-      "upstreamExtVersionCode": 106071,
+      "upstreamExtVersionCode": 106073,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
@@ -1312,7 +1314,7 @@
       "name": "ManhwaWeb",
       "baseUrl": "https://manhwaweb.com",
       "lang": "es",
-      "version": 1,
+      "version": 2,
       "preset": "JSON_API",
       "status": "ACTIVE",
       "maxHtmlBytes": 2097152,
@@ -1321,17 +1323,9 @@
         "titleSelector": "$.name",
         "linkSelector": "$._id",
         "chapterSelector": "$.chapters[*]",
-        "pageImgSelector": "$.chapters.img[*]"
+        "pageImgSelector": "$.img[*]"
       },
       "pipelineSteps": [
-        {
-          "op": "json_path",
-          "expression": "$.data[*].name"
-        },
-        {
-          "op": "trim_normalize",
-          "collapseWhitespace": true
-        },
         {
           "op": "referer_bind",
           "refererUrl": "https://manhwaweb.com/"
@@ -1377,7 +1371,7 @@
         "https://marmota.me"
       ],
       "upstreamSourceId": 5937472249278743372,
-      "upstreamExtVersionCode": 106060,
+      "upstreamExtVersionCode": 106062,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
@@ -1484,7 +1478,7 @@
         "https://monopolymanhua.com"
       ],
       "upstreamSourceId": 5862188113261788590,
-      "upstreamExtVersionCode": 106060,
+      "upstreamExtVersionCode": 106062,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
@@ -1520,7 +1514,7 @@
         "https://mundomanhwa.com"
       ],
       "upstreamSourceId": 7121772696835562045,
-      "upstreamExtVersionCode": 106060,
+      "upstreamExtVersionCode": 106062,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
@@ -1639,7 +1633,7 @@
         "https://ragnarokscanlation.org"
       ],
       "versionId": 2,
-      "upstreamExtVersionCode": 106063
+      "upstreamExtVersionCode": 106065
     },
     {
       "schemaVersion": 1,
@@ -1674,7 +1668,7 @@
         "https://seraphic-deviltry.com"
       ],
       "upstreamSourceId": 6626112947749020527,
-      "upstreamExtVersionCode": 106062,
+      "upstreamExtVersionCode": 106064,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
@@ -1820,7 +1814,7 @@
         "https://vermanhwa.com"
       ],
       "upstreamSourceId": 4150746388640244220,
-      "upstreamExtVersionCode": 106062,
+      "upstreamExtVersionCode": 106064,
       "upstreamRepo": "keiyoushi/extensions-source"
     },
     {
