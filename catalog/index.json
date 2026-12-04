@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T00:39:55Z",
-  "catalogRevision": 32,
+  "generatedAt": "2026-12-04T10:11:11Z",
+  "catalogRevision": 33,
   "recipes": [
     {
       "schemaVersion": 1,
@@ -772,10 +772,10 @@
       "name": "InfraFandub",
       "baseUrl": "https://infrafandub.com",
       "lang": "es",
-      "version": 1,
+      "version": 2,
       "versionId": 1,
       "preset": "MADARA",
-      "status": "ACTIVE",
+      "status": "DISABLED",
       "maxHtmlBytes": 2097152,
       "catalogPath": "/manga",
       "useHomeFallback": true,
