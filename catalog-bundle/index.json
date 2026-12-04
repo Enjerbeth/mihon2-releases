@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-26T23:00:30Z",
-  "catalogRevision": 32,
+  "generatedAt": "2026-11-27T10:31:27Z",
+  "catalogRevision": 35,
   "entries": [
     {
       "sourceId": "anzmanga_com",
@@ -8945,7 +8945,7 @@
       "name": "DragonTranslation.org",
       "baseUrl": "https://dragontranslation.org",
       "lang": "es",
-      "version": 1,
+      "version": 2,
       "versionId": 1,
       "preset": "MADARA",
       "status": "ACTIVE",
@@ -8960,7 +8960,7 @@
       ],
       "license": "Apache-2.0",
       "attribution": "The Tachiyomi / Keiyoushi Contributors",
-      "sha256": "c3399985f65cf5db553bb9dccb95ecf3840e58ac584f2c154294d6bf74d1b8de"
+      "sha256": "6151acc65cccd5b2fc435737e04890b932176a4602118de3bee88c5420a2a673"
     },
     {
       "sourceId": "es.dynasty",
@@ -9607,7 +9607,7 @@
       ],
       "license": "Apache-2.0",
       "attribution": "The Tachiyomi / Keiyoushi Contributors",
-      "sha256": "9c78be0d2fe2abf0aaed3b2cbc6196210bffce43993d262dea1ee9887d876fae"
+      "sha256": "df4cbc2204db99b6f7fcd1590febc1d0d0b3c971ab38bf83ec7b3fad55a4bb59"
     },
     {
       "sourceId": "es.lectortmoonlineunoriginal",
@@ -9683,7 +9683,7 @@
       "name": "LeerCapitulo",
       "baseUrl": "https://www.leercapitulo.co",
       "lang": "es",
-      "version": 2,
+      "version": 3,
       "versionId": 2,
       "preset": "CSS_GENERIC",
       "status": "ACTIVE",
@@ -9697,8 +9697,7 @@
         5621901596522308538
       ],
       "license": "Apache-2.0",
-      "attribution": "The Tachiyomi / Keiyoushi Contributors",
-      "sha256": "2609628fac9e45de0d4dc7a533796d318fab97a4b0a6a2c7d6551cdc13e3e897"
+      "attribution": "The Tachiyomi / Keiyoushi Contributors"
     },
     {
       "sourceId": "es.lhentaiunoriginal",
@@ -11413,7 +11412,7 @@
       "name": "ManhwaWeb",
       "baseUrl": "https://manhwaweb.com",
       "lang": "es",
-      "version": 1,
+      "version": 2,
       "versionId": 1,
       "preset": "JSON_API",
       "status": "ACTIVE",
@@ -11427,8 +11426,7 @@
         5943212552955476721
       ],
       "license": "Apache-2.0",
-      "attribution": "The Tachiyomi / Keiyoushi Contributors",
-      "sha256": "c916da5a955acdf0809b9aa6f4f6be5e2e31d3a77bf6b71f36be433837b1b2df"
+      "attribution": "The Tachiyomi / Keiyoushi Contributors"
     },
     {
       "sourceId": "marmota_me",
