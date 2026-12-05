@@ -1,6 +1,6 @@
-# Mihon 2 — Releases & Open Catalog
+# Manga Reader — Releases & Open Catalog
 
-Repositorio público de lanzamientos APK y catálogo abierto en español para **Mihon 2** (sin datos personales, credenciales ni configuraciones privadas).
+Repositorio público de lanzamientos APK y catálogo abierto en español para **Manga Reader** (sin datos personales, credenciales ni configuraciones privadas).
 
 ## Descargas
 
@@ -10,4 +10,4 @@ Repositorio público de lanzamientos APK y catálogo abierto en español para **
 ## Contenido
 
 - `catalog/index.json`: catálogo sincronizado de fuentes declarativas para actualización en caliente.
-- `Releases`: compilaciones públicas `mihon2-arm64-v8a.apk` y `mihon2-universal.apk`.
+- `Releases`: compilaciones públicas `manga-reader-arm64-v8a.apk` y `manga-reader-universal.apk`.
