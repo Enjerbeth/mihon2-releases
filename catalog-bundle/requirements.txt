@@ -1,3 +1,0 @@
-beautifulsoup4>=4.12,<5
-soupsieve>=2.5,<3
-jsonschema>=4.20,<5
