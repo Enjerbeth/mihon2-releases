@@ -1,0 +1,20 @@
+Manga Reader
+Copyright 2024-2026 Contributors
+
+This product includes software developed by:
+- Javier Tomás (2015) — Original Tachiyomi project
+- Mihon Open Source Project (2024) — Upstream Mihon reader foundation
+- The Tachiyomi / Keiyoushi Contributors — Declarative/extension primitives adapted under Apache-2.0
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Notice of Modifications (Apache-2.0 §4b):
+- Added standalone `custom-engine` module with declarative JSON pipeline execution,
+  sandboxed QuickJS evaluation, WebView session fallback, per-source circuit breaker,
+  and SSRF-safe public DNS resolution.
+- Added resumable HTTP APK downloader (`Range` / `If-Range`) and contract/CI validation tooling.
+- Removed all pre-installed third-party content sources from the application distribution.
